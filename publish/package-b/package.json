@@ -1,0 +1,13 @@
+{
+  "name": "package-b",
+  "version": "1.0.0",
+  "main": "index.js",
+  "peerDependencies": {
+    "undici-types": "^6.0.0"
+  },
+  "peerDependenciesMeta": {
+    "undici-types": {
+      "optional": true
+    }
+  }
+}

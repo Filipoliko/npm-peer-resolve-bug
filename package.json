@@ -1,0 +1,13 @@
+{
+  "name": "npm-peer-resolve-bug",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "npm pack publish/package-b/"
+  },
+  "workspaces": [
+    "./packages/*"
+  ],
+  "devDependencies": {
+    "package-b": "./package-b-1.0.0.tgz"
+  }
+}
